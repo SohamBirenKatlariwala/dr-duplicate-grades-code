@@ -1,0 +1,13 @@
+{
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "arch": "resnet50",
+ "side": 256,
+ "epochs_max": 20,
+ "patience": 4,
+ "hours": 1.1582846010393566,
+ "torch": "2.11.0+cu130"
+}

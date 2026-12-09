@@ -1,0 +1,103 @@
+{
+ "copy_pairs": 321,
+ "negatives": 600,
+ "neg_max_inliers": 59,
+ "neg_inliers_q99": 17.0,
+ "copy_inliers_min": 13,
+ "copy_inliers_median": 451.0,
+ "copies_verified": 306,
+ "copy_resid_median": 0.0,
+ "neg_resid_median": 33.0,
+ "copies_not_verified": [
+  [
+   "026dcd9af143",
+   "98e8adcf085c",
+   57,
+   0.0
+  ],
+  [
+   "1ae8c165fd53",
+   "5a36cea278ae",
+   58,
+   0.0
+  ],
+  [
+   "1e8a1fdee5b9",
+   "a47432cd41e7",
+   25,
+   0.0
+  ],
+  [
+   "1e8a1fdee5b9",
+   "b8ebedd382de",
+   25,
+   0.0
+  ],
+  [
+   "1e8a1fdee5b9",
+   "9f7eaf224b00",
+   25,
+   0.0
+  ],
+  [
+   "3f44d749cd0b",
+   "f9e1c439d4c8",
+   20,
+   0.0
+  ],
+  [
+   "40e9b5630438",
+   "77a9538b8362",
+   38,
+   0.0
+  ],
+  [
+   "42985aa2e32f",
+   "6165081b9021",
+   48,
+   0.0
+  ],
+  [
+   "54bbe3da103e",
+   "9a33293f90b5",
+   41,
+   0.0
+  ],
+  [
+   "681c3c115684",
+   "0df488d86631",
+   56,
+   0.0
+  ],
+  [
+   "8dc22e65c06f",
+   "d463abce569a",
+   13,
+   0.0
+  ],
+  [
+   "a47432cd41e7",
+   "b8ebedd382de",
+   25,
+   0.0
+  ],
+  [
+   "a47432cd41e7",
+   "9f7eaf224b00",
+   25,
+   0.0
+  ],
+  [
+   "b8ebedd382de",
+   "9f7eaf224b00",
+   25,
+   0.0
+  ],
+  [
+   "d7e5fe5245e0",
+   "ca9d987ffde2",
+   41,
+   0.0
+  ]
+ ]
+}

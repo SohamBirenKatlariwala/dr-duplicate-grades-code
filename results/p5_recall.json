@@ -1,0 +1,10 @@
+{
+ "pairs_scored": 15621255,
+ "threshold": 0.95,
+ "exhaustive_copies": 321,
+ "gated_copies": 321,
+ "found_by_both": 321,
+ "missed_by_gate": 0,
+ "gated_not_in_exhaustive": 0,
+ "pairs_between_0.80_and_threshold": 1
+}

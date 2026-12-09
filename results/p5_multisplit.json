@@ -1,0 +1,36 @@
+{
+ "aptos": {
+  "n_split_seeds": 5,
+  "mean_grouped_minus_random": 0.005160995717913397,
+  "t95": [
+   -0.014457629150796972,
+   0.024779620586623766
+  ],
+  "range": [
+   -0.015962440445760562,
+   0.025419616360277897
+  ],
+  "qwk_random_mean": 0.8858744702008288,
+  "qwk_grouped_mean": 0.891035465918742,
+  "leaked_images_total": 187,
+  "qwk_leaked_pooled": 0.73139259294726,
+  "qwk_clean_pooled": 0.8877121529074106
+ },
+ "ddr": {
+  "n_split_seeds": 5,
+  "mean_grouped_minus_random": -0.00623282280284101,
+  "t95": [
+   -0.010911256040437939,
+   -0.0015543895652440796
+  ],
+  "range": [
+   -0.010730589850916017,
+   -0.0011850110579353368
+  ],
+  "qwk_random_mean": 0.8671635426459243,
+  "qwk_grouped_mean": 0.8609307198430832,
+  "leaked_images_total": 231,
+  "qwk_leaked_pooled": 0.953677878042111,
+  "qwk_clean_pooled": 0.8653898565709242
+ }
+}

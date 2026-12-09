@@ -1,0 +1,53 @@
+{
+ "images": 5590,
+ "train": 3662,
+ "test": 1928,
+ "ncc_threshold": 0.95,
+ "neg_ncc_q999": 0.4606763422489166,
+ "candidates": 296638,
+ "copy_pairs": 321,
+ "copy_pairs_train_train": 148,
+ "copy_pairs_train_test": 167,
+ "copy_pairs_test_test": 6,
+ "images_in_any_copy_pair": 574,
+ "train_train_exact_agree": 0.7094594594594594,
+ "train_train_referable_agree": 0.9527027027027027,
+ "train_train_qwk": 0.7677076625885383,
+ "train_train_crosstab": {
+  "0": {
+   "0": 5,
+   "1": 2,
+   "2": 0,
+   "3": 0,
+   "4": 0
+  },
+  "1": {
+   "0": 2,
+   "1": 26,
+   "2": 4,
+   "3": 0,
+   "4": 1
+  },
+  "2": {
+   "0": 0,
+   "1": 2,
+   "2": 55,
+   "3": 6,
+   "4": 6
+  },
+  "3": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 7,
+   "4": 7
+  },
+  "4": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 5,
+   "4": 12
+  }
+ }
+}
